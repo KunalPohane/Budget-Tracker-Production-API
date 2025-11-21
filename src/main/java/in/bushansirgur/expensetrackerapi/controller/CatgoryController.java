@@ -37,6 +37,7 @@ public class CatgoryController {
         return categoryMapper.mapToCategoryResponse(categoryDTO);
     }
 
+
     /**
      * API for reading the categories
      * @return list
